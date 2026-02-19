@@ -1,0 +1,42 @@
+{
+  "title": "prelit_01A_presil",
+  "date": "4/02/26",
+  "description": {},
+  "license": {
+    "es": "Esta obra está bajo una licencia de Creative Commons <a href=\"https://creativecommons.org/licenses/by-nc-sa/4.0\">BY-NC-SA<\/a>"
+  },
+  "meta_langs": [
+    "es"
+  ],
+  "mainFile": "prelit_03b_presil.jclic",
+  "cover": "project-cover.jpg",
+  "thumbnail": "project-thumb.jpg",
+  "activities": 15,
+  "mediaFiles": 18,
+  "totalSize": 502147,
+  "files": [
+    "14.png",
+    "abeja-resized.jpg",
+    "abeja.mp3",
+    "colibri-resized.jpg",
+    "colibri.mp3",
+    "favicon.ico",
+    "guacamaya-resized.jpg",
+    "guacamaya.mp3",
+    "icon-192.png",
+    "icon-72.png",
+    "imsmanifest.xml",
+    "index.html",
+    "loro-resized.jpg",
+    "loro.mp3",
+    "polilla-resized.jpg",
+    "polilla.mp3",
+    "prelit_03b_presil.jclic",
+    "prelit_03b_presil.jclic.js",
+    "project-cover.jpg",
+    "project-thumb.jpg",
+    "project.json",
+    "tucan-resized.jpg",
+    "tucan.mp3"
+  ]
+}
